@@ -1,0 +1,3 @@
+root = term ([+-] term)* ;
+term = atom ([*/] atom)* ;
+atom = [0-9]+ | "(" root ")" ;

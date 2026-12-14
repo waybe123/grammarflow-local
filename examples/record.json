@@ -1,0 +1,9 @@
+{
+  "type": "object",
+  "properties": {
+    "label": {"enum": ["positive", "neutral", "negative"]},
+    "priority": {"type": "integer", "minimum": 0, "maximum": 5}
+  },
+  "required": ["label", "priority"],
+  "additionalProperties": false
+}

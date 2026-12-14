@@ -1,0 +1,2 @@
+root = row ("\n" row)* ;
+row = [0-9]+ "," [A-Za-z]+ "," ("true" | "false") ;

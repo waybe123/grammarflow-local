@@ -1,0 +1,4 @@
+include CHANGELOG.md SECURITY.md CONTRIBUTING.md API.md
+recursive-include examples *.py *.json *.ebnf
+recursive-include reports *.csv *.json *.md *.png
+recursive-include tests *.py
