@@ -1,0 +1,164 @@
+[
+  {
+    "model": "SmolLM2-135M-Instruct",
+    "question": "Read the ticket ID from T-3. Return id as a digit.",
+    "answer": "{\"id\":0}",
+    "target": {
+      "id": 3
+    },
+    "correct": false,
+    "status": "complete"
+  },
+  {
+    "model": "SmolLM2-135M-Instruct",
+    "question": "Write user with nested city equal to İzmir.",
+    "answer": "{\"user\":{\"city\":\"İzmir\"}}",
+    "target": {
+      "user": {
+        "city": "İzmir"
+      }
+    },
+    "correct": true,
+    "status": "complete"
+  },
+  {
+    "model": "SmolLM2-135M-Instruct",
+    "question": "List the digits of 03 in order.",
+    "answer": "[0,3]",
+    "target": [
+      0,
+      3
+    ],
+    "correct": true,
+    "status": "complete"
+  },
+  {
+    "model": "SmolLM2-135M-Instruct",
+    "question": "Select option 4 (one based) from ['red', 'blue', 'teal', 'gold', 'gray', 'pink', 'tan', 'navy', 'lime', 'cyan'].",
+    "answer": "\"red\"",
+    "target": "gold",
+    "correct": false,
+    "status": "complete"
+  },
+  {
+    "model": "SmolLM2-135M-Instruct",
+    "question": "Represent move(x=3,y=0) with name and args.",
+    "answer": "{\"name\":\"move\",\"args\":{\"x\":0,\"y\":9}}",
+    "target": {
+      "name": "move",
+      "args": {
+        "x": 3,
+        "y": 0
+      }
+    },
+    "correct": false,
+    "status": "complete"
+  },
+  {
+    "model": "SmolLM2-135M-Instruct",
+    "question": "Copy 🐈 as icon.",
+    "answer": "{\"icon\":\"🐈\"}",
+    "target": {
+      "icon": "🐈"
+    },
+    "correct": true,
+    "status": "complete"
+  },
+  {
+    "model": "SmolLM2-135M-Instruct",
+    "question": "Return string row followed by a space, quoted gold, newline and backslash.",
+    "answer": "\"row \\\"red\\\"\\n\\\\\"",
+    "target": "row \"gold\"\n\\",
+    "correct": false,
+    "status": "complete"
+  },
+  {
+    "model": "SmolLM2-135M-Instruct",
+    "question": "Write 0 plus 3 as digit+digit, no spaces.",
+    "answer": "0+3",
+    "target": "0+3",
+    "correct": true,
+    "status": "complete"
+  },
+  {
+    "model": "SmolLM2-360M-Instruct",
+    "question": "Read the ticket ID from T-3. Return id as a digit.",
+    "answer": "{\"id\":9}",
+    "target": {
+      "id": 3
+    },
+    "correct": false,
+    "status": "complete"
+  },
+  {
+    "model": "SmolLM2-360M-Instruct",
+    "question": "Write user with nested city equal to İzmir.",
+    "answer": "{\"user\":{\"city\":\"İzmir\"}}",
+    "target": {
+      "user": {
+        "city": "İzmir"
+      }
+    },
+    "correct": true,
+    "status": "complete"
+  },
+  {
+    "model": "SmolLM2-360M-Instruct",
+    "question": "List the digits of 03 in order.",
+    "answer": "[0,3]",
+    "target": [
+      0,
+      3
+    ],
+    "correct": true,
+    "status": "complete"
+  },
+  {
+    "model": "SmolLM2-360M-Instruct",
+    "question": "Select option 4 (one based) from ['red', 'blue', 'teal', 'gold', 'gray', 'pink', 'tan', 'navy', 'lime', 'cyan'].",
+    "answer": "\"red\"",
+    "target": "gold",
+    "correct": false,
+    "status": "complete"
+  },
+  {
+    "model": "SmolLM2-360M-Instruct",
+    "question": "Represent move(x=3,y=0) with name and args.",
+    "answer": "{\"name\":\"move\",\"args\":{\"x\":3,\"y\":0}}",
+    "target": {
+      "name": "move",
+      "args": {
+        "x": 3,
+        "y": 0
+      }
+    },
+    "correct": true,
+    "status": "complete"
+  },
+  {
+    "model": "SmolLM2-360M-Instruct",
+    "question": "Copy 🐈 as icon.",
+    "answer": "{\"icon\":\"🐈\"}",
+    "target": {
+      "icon": "🐈"
+    },
+    "correct": true,
+    "status": "complete"
+  },
+  {
+    "model": "SmolLM2-360M-Instruct",
+    "question": "Return string row followed by a space, quoted gold, newline and backslash.",
+    "answer": "\"row \\\"red\\\"\\n\\\\\"",
+    "target": "row \"gold\"\n\\",
+    "correct": false,
+    "status": "complete"
+  },
+  {
+    "model": "SmolLM2-360M-Instruct",
+    "question": "Write 0 plus 3 as digit+digit, no spaces.",
+    "answer": "0+3",
+    "target": "0+3",
+    "correct": true,
+    "status": "complete"
+  }
+]

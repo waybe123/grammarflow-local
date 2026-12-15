@@ -1,0 +1,288 @@
+task,kind,mode,model,device,prompt,expected,text,status,tokens,seconds,first,masking,hits,calls,syntax,schema,required,accepted,accuracy,complete,truncated,dead_end,ram_mb,vram_mb,rejected
+0,extract,plain,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Read the ticket ID from T-3. Return id as a digit.<|im_end|>
+<|im_start|>assistant
+","{""id"":3}",T-3 is a 3-digit ticket ID.,complete,13,0.7643669999670237,0.20681959995999932,0,0,0,False,False,False,False,False,True,False,False,1271.84765625,0.0,
+0,extract,prompt,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Read the ticket ID from T-3. Return id as a digit. Output only JSON matching {""type"":""object"",""properties"":{""id"":{""type"":""integer"",""minimum"":0,""maximum"":9}},""required"":[""id""],""additionalProperties"":false}<|im_end|>
+<|im_start|>assistant
+","{""id"":3}","T-3. Return id as a digit. Output only JSON matching {""type"":""object"",""properties"":{""id"":{""type"":""integer"",""minimum"":0",truncated,32,1.8848207000410184,0.300160099985078,0,0,0,False,False,False,False,False,False,True,False,1281.7734375,0.0,
+0,extract,validation,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Read the ticket ID from T-3. Return id as a digit. Output only JSON matching {""type"":""object"",""properties"":{""id"":{""type"":""integer"",""minimum"":0,""maximum"":9}},""required"":[""id""],""additionalProperties"":false}<|im_end|>
+<|im_start|>assistant
+","{""id"":3}","T-3. Return id as a digit. Output only JSON matching {""type"":""object"",""properties"":{""id"":{""type"":""integer"",""minimum"":0",truncated,32,1.8848607999971136,0.300160099985078,0,0,0,False,False,False,False,False,False,True,False,1281.7734375,0.0,True
+0,extract,uncached,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Read the ticket ID from T-3. Return id as a digit. Output only JSON matching {""type"":""object"",""properties"":{""id"":{""type"":""integer"",""minimum"":0,""maximum"":9}},""required"":[""id""],""additionalProperties"":false}<|im_end|>
+<|im_start|>assistant
+","{""id"":3}","{""id"":0}",complete,6,0.5529944999143481,0.29659719998016953,0.0015225999522954226,0,6,True,True,True,True,False,True,False,False,1283.1640625,0.0,
+0,extract,cached,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Read the ticket ID from T-3. Return id as a digit. Output only JSON matching {""type"":""object"",""properties"":{""id"":{""type"":""integer"",""minimum"":0,""maximum"":9}},""required"":[""id""],""additionalProperties"":false}<|im_end|>
+<|im_start|>assistant
+","{""id"":3}","{""id"":0}",complete,6,0.5330760000506416,0.27111520001199096,0.0015592998825013638,0,6,True,True,True,True,False,True,False,False,1283.1796875,0.0,
+1,nested,plain,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Write user with nested city equal to İzmir.<|im_end|>
+<|im_start|>assistant
+","{""user"":{""city"":""İzmir""}}","Here's a user with nested city equal to İzmir:
+
+""İzmir""
+
+This user has nested city equal to """,truncated,32,1.8710030000656843,0.3074196999659762,0,0,0,False,False,False,False,False,False,True,False,1283.1796875,0.0,
+1,nested,prompt,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Write user with nested city equal to İzmir. Output only JSON matching {""type"":""object"",""properties"":{""user"":{""type"":""object"",""properties"":{""city"":{""enum"":[""İzmir"",""東京"",""Lima"",""München"",""دبي"",""서울"",""Łódź"",""深圳"",""Αθήνα"",""Paris""]}},""required"":[""city""],""additionalProperties"":false}},""required"":[""user""],""additionalProperties"":false}<|im_end|>
+<|im_start|>assistant
+","{""user"":{""city"":""İzmir""}}","{
+  ""type"":""object"",""properties"":{""user"":{""type"":""object"",""properties"":{""city"":{""enum"":[""İzmir"",""",truncated,32,1.917797499918379,0.4477983999531716,0,0,0,False,False,False,False,False,False,True,False,1302.48828125,0.0,
+1,nested,validation,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Write user with nested city equal to İzmir. Output only JSON matching {""type"":""object"",""properties"":{""user"":{""type"":""object"",""properties"":{""city"":{""enum"":[""İzmir"",""東京"",""Lima"",""München"",""دبي"",""서울"",""Łódź"",""深圳"",""Αθήνα"",""Paris""]}},""required"":[""city""],""additionalProperties"":false}},""required"":[""user""],""additionalProperties"":false}<|im_end|>
+<|im_start|>assistant
+","{""user"":{""city"":""İzmir""}}","{
+  ""type"":""object"",""properties"":{""user"":{""type"":""object"",""properties"":{""city"":{""enum"":[""İzmir"",""",truncated,32,1.9178657998563722,0.4477983999531716,0,0,0,False,False,False,False,False,False,True,False,1302.48828125,0.0,True
+1,nested,uncached,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Write user with nested city equal to İzmir. Output only JSON matching {""type"":""object"",""properties"":{""user"":{""type"":""object"",""properties"":{""city"":{""enum"":[""İzmir"",""東京"",""Lima"",""München"",""دبي"",""서울"",""Łódź"",""深圳"",""Αθήνα"",""Paris""]}},""required"":[""city""],""additionalProperties"":false}},""required"":[""user""],""additionalProperties"":false}<|im_end|>
+<|im_start|>assistant
+","{""user"":{""city"":""İzmir""}}","{""user"":{""city"":""İzmir""}}",complete,15,1.1294101999374107,0.4863406999502331,0.0034490999532863498,0,15,True,True,True,True,True,True,False,False,1302.48828125,0.0,
+1,nested,cached,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Write user with nested city equal to İzmir. Output only JSON matching {""type"":""object"",""properties"":{""user"":{""type"":""object"",""properties"":{""city"":{""enum"":[""İzmir"",""東京"",""Lima"",""München"",""دبي"",""서울"",""Łódź"",""深圳"",""Αθήνα"",""Paris""]}},""required"":[""city""],""additionalProperties"":false}},""required"":[""user""],""additionalProperties"":false}<|im_end|>
+<|im_start|>assistant
+","{""user"":{""city"":""İzmir""}}","{""user"":{""city"":""İzmir""}}",complete,15,1.1821101000532508,0.4745574000990018,0.0033211002591997385,0,15,True,True,True,True,True,True,False,False,1302.84765625,0.0,
+2,array,plain,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+List the digits of 03 in order.<|im_end|>
+<|im_start|>assistant
+","[0,3]","03 is a number that can be represented as 3 + 0 + 1. To find the digits of 03, we need to add",truncated,32,1.5068455999717116,0.14081759995315224,0,0,0,False,False,,False,False,False,True,False,1302.84765625,0.0,
+2,array,prompt,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+List the digits of 03 in order. Output only JSON matching {""type"":""array"",""items"":{""type"":""integer"",""minimum"":0,""maximum"":9},""minItems"":2,""maxItems"":2}<|im_end|>
+<|im_start|>assistant
+","[0,3]","```json
+{
+  ""type"":""array"",
+  ""items"":[
+    {
+      ""type"":""integer"",
+      ""minimum"":0,
+      ""maximum",truncated,32,1.5979276000289246,0.24812310002744198,0,0,0,False,False,,False,False,False,True,False,1302.84765625,0.0,
+2,array,validation,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+List the digits of 03 in order. Output only JSON matching {""type"":""array"",""items"":{""type"":""integer"",""minimum"":0,""maximum"":9},""minItems"":2,""maxItems"":2}<|im_end|>
+<|im_start|>assistant
+","[0,3]","```json
+{
+  ""type"":""array"",
+  ""items"":[
+    {
+      ""type"":""integer"",
+      ""minimum"":0,
+      ""maximum",truncated,32,1.5979628000641242,0.24812310002744198,0,0,0,False,False,,False,False,False,True,False,1302.84765625,0.0,True
+2,array,uncached,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+List the digits of 03 in order. Output only JSON matching {""type"":""array"",""items"":{""type"":""integer"",""minimum"":0,""maximum"":9},""minItems"":2,""maxItems"":2}<|im_end|>
+<|im_start|>assistant
+","[0,3]","[0,3]",complete,6,0.4785808000015095,0.2475743000395596,0.0014716999139636755,0,6,True,True,,True,True,True,False,False,1302.84765625,0.0,
+2,array,cached,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+List the digits of 03 in order. Output only JSON matching {""type"":""array"",""items"":{""type"":""integer"",""minimum"":0,""maximum"":9},""minItems"":2,""maxItems"":2}<|im_end|>
+<|im_start|>assistant
+","[0,3]","[0,3]",complete,6,0.48015340010169894,0.25769890006631613,0.0014165999600663781,0,6,True,True,,True,True,True,False,False,1302.84765625,0.0,
+3,choice,plain,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Select option 4 (one based) from ['red', 'blue', 'teal', 'gold', 'gray', 'pink', 'tan', 'navy', 'lime', 'cyan'].<|im_end|>
+<|im_start|>assistant
+","""gold""",The correct answer is 'navy'.,complete,9,0.5560640000039712,0.19254710001405329,0,0,0,False,False,,False,False,True,False,False,1302.84765625,0.0,
+3,choice,prompt,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Select option 4 (one based) from ['red', 'blue', 'teal', 'gold', 'gray', 'pink', 'tan', 'navy', 'lime', 'cyan']. Output only JSON matching {""enum"":[""red"",""blue"",""teal"",""gold"",""gray"",""pink"",""tan"",""navy"",""lime"",""cyan""]}<|im_end|>
+<|im_start|>assistant
+","""gold""","""red""",complete,4,0.45308309991378337,0.3274480999680236,0,0,0,True,True,,True,False,True,False,False,1302.84765625,0.0,
+3,choice,validation,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Select option 4 (one based) from ['red', 'blue', 'teal', 'gold', 'gray', 'pink', 'tan', 'navy', 'lime', 'cyan']. Output only JSON matching {""enum"":[""red"",""blue"",""teal"",""gold"",""gray"",""pink"",""tan"",""navy"",""lime"",""cyan""]}<|im_end|>
+<|im_start|>assistant
+","""gold""","""red""",complete,4,0.4531530999811366,0.3274480999680236,0,0,0,True,True,,True,False,True,False,False,1302.84765625,0.0,False
+3,choice,uncached,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Select option 4 (one based) from ['red', 'blue', 'teal', 'gold', 'gray', 'pink', 'tan', 'navy', 'lime', 'cyan']. Output only JSON matching {""enum"":[""red"",""blue"",""teal"",""gold"",""gray"",""pink"",""tan"",""navy"",""lime"",""cyan""]}<|im_end|>
+<|im_start|>assistant
+","""gold""","""red""",complete,4,0.3941577000077814,0.25298089999705553,0.003916700137779117,0,4,True,True,,True,False,True,False,False,1302.84765625,0.0,
+3,choice,cached,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Select option 4 (one based) from ['red', 'blue', 'teal', 'gold', 'gray', 'pink', 'tan', 'navy', 'lime', 'cyan']. Output only JSON matching {""enum"":[""red"",""blue"",""teal"",""gold"",""gray"",""pink"",""tan"",""navy"",""lime"",""cyan""]}<|im_end|>
+<|im_start|>assistant
+","""gold""","""red""",complete,4,0.4748495001113042,0.3355773000512272,0.0010131001472473145,0,4,True,True,,True,False,True,False,False,1302.84765625,0.0,
+4,call,plain,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Represent move(x=3,y=0) with name and args.<|im_end|>
+<|im_start|>assistant
+","{""name"":""move"",""args"":{""x"":3,""y"":0}}","Here's how you can use the `map` function to represent a move with a name and arguments:
+
+```python
+def move(x, y",truncated,32,1.5378864998929203,0.17206849996000528,0,0,0,False,False,False,False,False,False,True,False,1302.84765625,0.0,
+4,call,prompt,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Represent move(x=3,y=0) with name and args. Output only JSON matching {""type"":""object"",""properties"":{""name"":{""const"":""move""},""args"":{""type"":""object"",""properties"":{""x"":{""type"":""integer"",""minimum"":0,""maximum"":9},""y"":{""type"":""integer"",""minimum"":0,""maximum"":9}},""required"":[""x"",""y""],""additionalProperties"":false}},""required"":[""name"",""args""],""additionalProperties"":false}<|im_end|>
+<|im_start|>assistant
+","{""name"":""move"",""args"":{""x"":3,""y"":0}}","{""type"":""object"",""properties"":{""name"":{""const"":""move""},""args"":{""type"":""object"",""properties"":{""x"":{""type"":""integer",truncated,32,1.6897726999595761,0.34506590000819415,0,0,0,False,False,False,False,False,False,True,False,1302.84765625,0.0,
+4,call,validation,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Represent move(x=3,y=0) with name and args. Output only JSON matching {""type"":""object"",""properties"":{""name"":{""const"":""move""},""args"":{""type"":""object"",""properties"":{""x"":{""type"":""integer"",""minimum"":0,""maximum"":9},""y"":{""type"":""integer"",""minimum"":0,""maximum"":9}},""required"":[""x"",""y""],""additionalProperties"":false}},""required"":[""name"",""args""],""additionalProperties"":false}<|im_end|>
+<|im_start|>assistant
+","{""name"":""move"",""args"":{""x"":3,""y"":0}}","{""type"":""object"",""properties"":{""name"":{""const"":""move""},""args"":{""type"":""object"",""properties"":{""x"":{""type"":""integer",truncated,32,1.6898235998814926,0.34506590000819415,0,0,0,False,False,False,False,False,False,True,False,1302.84765625,0.0,True
+4,call,uncached,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Represent move(x=3,y=0) with name and args. Output only JSON matching {""type"":""object"",""properties"":{""name"":{""const"":""move""},""args"":{""type"":""object"",""properties"":{""x"":{""type"":""integer"",""minimum"":0,""maximum"":9},""y"":{""type"":""integer"",""minimum"":0,""maximum"":9}},""required"":[""x"",""y""],""additionalProperties"":false}},""required"":[""name"",""args""],""additionalProperties"":false}<|im_end|>
+<|im_start|>assistant
+","{""name"":""move"",""args"":{""x"":3,""y"":0}}","{""name"":""move"",""args"":{""x"":0,""y"":9}}",complete,21,1.306889700004831,0.4072256999788806,0.0039163000183179975,0,21,True,True,True,True,False,True,False,False,1302.84765625,0.0,
+4,call,cached,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Represent move(x=3,y=0) with name and args. Output only JSON matching {""type"":""object"",""properties"":{""name"":{""const"":""move""},""args"":{""type"":""object"",""properties"":{""x"":{""type"":""integer"",""minimum"":0,""maximum"":9},""y"":{""type"":""integer"",""minimum"":0,""maximum"":9}},""required"":[""x"",""y""],""additionalProperties"":false}},""required"":[""name"",""args""],""additionalProperties"":false}<|im_end|>
+<|im_start|>assistant
+","{""name"":""move"",""args"":{""x"":3,""y"":0}}","{""name"":""move"",""args"":{""x"":0,""y"":9}}",complete,21,1.295191299985163,0.3723490000702441,0.0040507998783141375,0,21,True,True,True,True,False,True,False,False,1302.84765625,0.0,
+5,emoji,plain,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Copy 🐈 as icon.<|im_end|>
+<|im_start|>assistant
+","{""icon"":""🐈""}","🐈
+
+I'm ready to help you with your writing needs. What's your text you'd like me to help you with?",complete,30,1.392850699950941,0.1534313999582082,0,0,0,False,False,False,False,False,True,False,False,1302.84765625,0.0,
+5,emoji,prompt,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Copy 🐈 as icon. Output only JSON matching {""type"":""object"",""properties"":{""icon"":{""enum"":[""🐈"",""🍇"",""🌍"",""🦊"",""🍕"",""🐙"",""🌷"",""🚆"",""🎲"",""🎁""]}},""required"":[""icon""],""additionalProperties"":false}<|im_end|>
+<|im_start|>assistant
+","{""icon"":""🐈""}","""🐈""
+
+""🍇""
+
+""🌍""
+
+""🦊""
+
+""🍕",truncated,32,1.759565700078383,0.3440006000455469,0,0,0,False,False,False,False,False,False,True,False,1302.84765625,0.0,
+5,emoji,validation,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Copy 🐈 as icon. Output only JSON matching {""type"":""object"",""properties"":{""icon"":{""enum"":[""🐈"",""🍇"",""🌍"",""🦊"",""🍕"",""🐙"",""🌷"",""🚆"",""🎲"",""🎁""]}},""required"":[""icon""],""additionalProperties"":false}<|im_end|>
+<|im_start|>assistant
+","{""icon"":""🐈""}","""🐈""
+
+""🍇""
+
+""🌍""
+
+""🦊""
+
+""🍕",truncated,32,1.7596011001151055,0.3440006000455469,0,0,0,False,False,False,False,False,False,True,False,1302.84765625,0.0,True
+5,emoji,uncached,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Copy 🐈 as icon. Output only JSON matching {""type"":""object"",""properties"":{""icon"":{""enum"":[""🐈"",""🍇"",""🌍"",""🦊"",""🍕"",""🐙"",""🌷"",""🚆"",""🎲"",""🎁""]}},""required"":[""icon""],""additionalProperties"":false}<|im_end|>
+<|im_start|>assistant
+","{""icon"":""🐈""}","{""icon"":""🐈""}",complete,10,0.6417759000323713,0.28136290004476905,0.0018469998612999916,0,10,True,True,True,True,True,True,False,False,1302.84765625,0.0,
+5,emoji,cached,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Copy 🐈 as icon. Output only JSON matching {""type"":""object"",""properties"":{""icon"":{""enum"":[""🐈"",""🍇"",""🌍"",""🦊"",""🍕"",""🐙"",""🌷"",""🚆"",""🎲"",""🎁""]}},""required"":[""icon""],""additionalProperties"":false}<|im_end|>
+<|im_start|>assistant
+","{""icon"":""🐈""}","{""icon"":""🐈""}",complete,10,0.7649165000766516,0.318162800045684,0.002170699881389737,0,10,True,True,True,True,True,True,False,False,1302.84765625,0.0,
+6,escape,plain,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Return string row followed by a space, quoted gold, newline and backslash.<|im_end|>
+<|im_start|>assistant
+","""row \""gold\""\n\\""","```python
+def return_string_row_with_space(row):
+    return ""\n"".join(f""{row[0]:.2f",truncated,32,1.5157446999801323,0.1037572999484837,0,0,0,False,False,,False,False,False,True,False,1302.84765625,0.0,
+6,escape,prompt,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Return string row followed by a space, quoted gold, newline and backslash. Output only JSON matching {""enum"":[""row \""red\""\n\\"",""row \""blue\""\n\\"",""row \""teal\""\n\\"",""row \""gold\""\n\\"",""row \""gray\""\n\\"",""row \""pink\""\n\\"",""row \""tan\""\n\\"",""row \""navy\""\n\\"",""row \""lime\""\n\\"",""row \""cyan\""\n\\""]}<|im_end|>
+<|im_start|>assistant
+","""row \""gold\""\n\\""","```json
+{
+    ""enum"": [""row \""red\""\n\\"",""row \""blue\""\n\\"",""row \""teal\""\n",truncated,32,2.022853899979964,0.45509790000505745,0,0,0,False,False,,False,False,False,True,False,1302.84765625,0.0,
+6,escape,validation,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Return string row followed by a space, quoted gold, newline and backslash. Output only JSON matching {""enum"":[""row \""red\""\n\\"",""row \""blue\""\n\\"",""row \""teal\""\n\\"",""row \""gold\""\n\\"",""row \""gray\""\n\\"",""row \""pink\""\n\\"",""row \""tan\""\n\\"",""row \""navy\""\n\\"",""row \""lime\""\n\\"",""row \""cyan\""\n\\""]}<|im_end|>
+<|im_start|>assistant
+","""row \""gold\""\n\\""","```json
+{
+    ""enum"": [""row \""red\""\n\\"",""row \""blue\""\n\\"",""row \""teal\""\n",truncated,32,2.022886599996127,0.45509790000505745,0,0,0,False,False,,False,False,False,True,False,1302.84765625,0.0,True
+6,escape,uncached,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Return string row followed by a space, quoted gold, newline and backslash. Output only JSON matching {""enum"":[""row \""red\""\n\\"",""row \""blue\""\n\\"",""row \""teal\""\n\\"",""row \""gold\""\n\\"",""row \""gray\""\n\\"",""row \""pink\""\n\\"",""row \""tan\""\n\\"",""row \""navy\""\n\\"",""row \""lime\""\n\\"",""row \""cyan\""\n\\""]}<|im_end|>
+<|im_start|>assistant
+","""row \""gold\""\n\\""","""row \""red\""\n\\""",complete,10,0.8727926999563351,0.4190894999774173,0.0024381999392062426,0,10,True,True,,True,False,True,False,False,1302.84765625,0.0,
+6,escape,cached,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Return string row followed by a space, quoted gold, newline and backslash. Output only JSON matching {""enum"":[""row \""red\""\n\\"",""row \""blue\""\n\\"",""row \""teal\""\n\\"",""row \""gold\""\n\\"",""row \""gray\""\n\\"",""row \""pink\""\n\\"",""row \""tan\""\n\\"",""row \""navy\""\n\\"",""row \""lime\""\n\\"",""row \""cyan\""\n\\""]}<|im_end|>
+<|im_start|>assistant
+","""row \""gold\""\n\\""","""row \""red\""\n\\""",complete,10,0.8173751999856904,0.3737490000203252,0.002297900035046041,0,10,True,True,,True,False,True,False,False,1302.84765625,0.0,
+7,arithmetic,plain,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Write 0 plus 3 as digit+digit, no spaces.<|im_end|>
+<|im_start|>assistant
+","""0+3""",0 + 3 = 3,complete,8,0.500213099992834,0.16182100004516542,0,0,0,,,,False,False,True,False,False,1302.84765625,0.0,
+7,arithmetic,prompt,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Write 0 plus 3 as digit+digit, no spaces. Output only text matching root=[0-9] [+-] [0-9];<|im_end|>
+<|im_start|>assistant
+","""0+3""",0 + 3 = 3,complete,8,0.5316996000474319,0.19083480001427233,0,0,0,,,,False,False,True,False,False,1302.84765625,0.0,
+7,arithmetic,validation,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Write 0 plus 3 as digit+digit, no spaces. Output only text matching root=[0-9] [+-] [0-9];<|im_end|>
+<|im_start|>assistant
+","""0+3""",0 + 3 = 3,complete,8,0.5317214999813586,0.19083480001427233,0,0,0,,,,False,False,True,False,False,1302.84765625,0.0,True
+7,arithmetic,uncached,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Write 0 plus 3 as digit+digit, no spaces. Output only text matching root=[0-9] [+-] [0-9];<|im_end|>
+<|im_start|>assistant
+","""0+3""",0+3,complete,4,0.33610080007929355,0.1808427000651136,0.001286399899981916,0,4,,,,True,True,True,False,False,1302.84765625,0.0,
+7,arithmetic,cached,SmolLM2-135M-Instruct,cpu,"<|im_start|>system
+You are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>
+<|im_start|>user
+Write 0 plus 3 as digit+digit, no spaces. Output only text matching root=[0-9] [+-] [0-9];<|im_end|>
+<|im_start|>assistant
+","""0+3""",0+3,complete,4,0.40720180002972484,0.2573211999842897,0.001247500185854733,0,4,,,,True,True,True,False,False,1302.84765625,0.0,

@@ -107,3 +107,18 @@ grammars and unrestricted strings can make mask construction expensive.
 Batch generation is serial. The optional llama.cpp adapter has a stub test
 only. See [limits](API.md) and [security considerations](SECURITY.md).
 
+## Measured CUDA results
+
+| SmolLM2 Instruct | Prompt schema pass | Cached schema pass | Cached answer accuracy | Mean masking per response, cold¹ / cached | Cached tokens/s |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 135M | 2/70 | 70/70 | 33/80 | 2.48 / 1.28 ms | 27.37 |
+| 360M | 6/70 | 70/70 | 38/80 | 2.79 / 1.53 ms | 21.27 |
+
+¹ The first measurement disables both parser and token-mask caching. The
+trie and model KV cache remain active. All 80 constrained responses per
+model reached EOS and passed their grammar. The prompt-only baseline hit
+the 32-token cap on 68 and 58 tasks respectively. These are small,
+template-based tasks. Caching reduced masking time without a consistent
+throughput advantage. See the [protocol, charts and raw runs](reports)
+and [sample outputs](reports/demos.json).
+
